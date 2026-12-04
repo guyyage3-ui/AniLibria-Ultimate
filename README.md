@@ -34,7 +34,7 @@ pnpm pack:win
 Сборка проверена на JDK 17 и Android SDK Platform 36 / Build Tools 36.0.0:
 
 ```powershell
-.\\gradlew.bat :media-mobile:assembleDebug :app-mobile:assembleDebug :app-tv:assembleDebug
+.\gradlew.bat :media-mobile:assembleDebug :app-mobile:assembleDebug :app-tv:assembleDebug
 ```
 
 Команда создаёт варианты APK для телефона и ТВ в соответствующих папках `build/outputs/apk/`.
